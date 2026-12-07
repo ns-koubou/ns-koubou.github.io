@@ -264,10 +264,8 @@ blockquote {
 blockquote:before {
     position: absolute;
     left: -.5em;
-    content: 'â€œ'
 }
 blockquote:after {
-    content: 'â€';
     margin-left: -.05em
 }
 mark {
